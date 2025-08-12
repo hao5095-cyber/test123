@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自我介紹</title>
+    <style>
+        :root {
+            --primary-color: #FF5722; /* 主色 */
+            --secondary-color: #FFAB91;
+            --text-color: #333;
+            --bg-color: #FFF8F6;
+            --max-width: 900px;
+        }
+
+        body {
+            font-family: "Noto Sans TC", sans-serif;
+            margin: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+        }
+
+        nav {
+            margin-top: 0.5rem;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 0.5rem;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        nav a:hover,
+        nav a:focus {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: var(--max-width);
+            margin: auto;
+            padding: 1rem;
+        }
+
+        section {
+            margin-bottom: 2rem;
+            background-color: white;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        section h2 {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            margin-top: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 50%;
+        }
+
+        .intro {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        @media (min-width: 600px) {
+            .intro {
+                flex-direction: row;
+                text-align: left;
+                gap: 1.5rem;
+            }
+            .intro img {
+                flex-shrink: 0;
+                width: 150px;
+                height: 150px;
+                object-fit: cover;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header role="banner">
+        <h1>關於我 LisaHao</h1>
+        <nav aria-label="主要導覽">
+            <a href="#about">自我介紹</a>
+            <a href="#skills">技能</a>
+            <a href="#contact">聯絡方式</a>
+        </nav>
+    </header>
+
+    <main role="main">
+        <section id="about" aria-labelledby="about-title">
+            <div class="intro">
+                <img src="profile.jpg" alt="我的照片" aria-hidden="false">
+                <div>
+                    <h2 id="about-title">自我介紹</h2>
+                    <p>您好！我是前端工程師，熱愛設計與開發響應式、易用且美觀的網站。擅長 HTML5、CSS3 與無障礙設計，致力於將技術與創意結合，打造更好的使用者體驗。</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" aria-labelledby="skills-title">
+            <h2 id="skills-title">技能</h2>
+            <ul>
+                <li>HTML5 / CSS3 響應式網頁設計</li>
+                <li>無障礙網頁 (ARIA) 實作</li>
+                <li>跨瀏覽器相容性優化</li>
+                <li>設計系統與排版規劃</li>
+            </ul>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">聯絡方式</h2>
+            <p>Email: <a href="mailto:example@example.com">example@example.com</a></p>
+            <p>LinkedIn: <a href="https://linkedin.com" target="_blank" rel="noopener">linkedin.com</a></p>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2025 我的個人網站</p>
+    </footer>
+</body>
+</html>
